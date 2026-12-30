@@ -3,7 +3,7 @@
     "Device Id": "ba6719813b2dc879", 
     "username": "atick",
     "password": "pass",
-    "expiry": "2025-10-15" // DATE FORMAT~ YYYY-MM-DD
+    "expiry": "2027-10-15" // DATE FORMAT~ YYYY-MM-DD
   },
   {
     "Device Id": "",  // NO DEVICE ID, LOGIN NOT WORK 
