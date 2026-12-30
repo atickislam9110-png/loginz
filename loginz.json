@@ -1,8 +1,8 @@
 [
   {
-    "Device Id": "PASTE-DEVICE-ID", 
-    "username": "PASTE-USERNAME",
-    "password": "PASTE-PASSWORD",
+    "Device Id": "ba6719813b2dc879", 
+    "username": "joyonto",
+    "password": "pass1",
     "expiry": "2025-10-15" // DATE FORMAT~ YYYY-MM-DD
   },
   {
